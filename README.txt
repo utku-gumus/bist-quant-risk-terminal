@@ -1,6 +1,5 @@
 # ⚡ PyTorch Multi-Stock Quant & Risk Terminal
 
-[![Live Terminal](https://img.shields.io/badge/Streamlit-Live_Terminal_%7C_Canlı_Uygulama-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://utkug-bist-quant-risk-terminal.streamlit.app/)
 
 [🇬🇧 English](#-english) | [🇹🇷 Türkçe](#-türkçe)
 
