@@ -41,3 +41,5 @@ bist-quant-risk-terminal/
 ├── requirements.txt         # Python dependencies
 ├── .gitignore               # Git ignore rules
 └── README.md                # Bilingual documentation
+
+[![Live Terminal](https://img.shields.io/badge/https://utkug-bist-quant-risk-terminal.streamlit.app/-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](CANLI_LINKIN)
